@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Website - Level 4 Expert</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light text-dark py-5">
+
+    <div class="container text-center">
+        
+        <header class="mb-5">
+            <h1 class="display-4 text-primary fw-bold">My Internship Project</h1>
+            <p class="lead text-muted">Level 4: Expert (Bootstrap & Sass Integration)</p>
+            <div class="bg-primary mx-auto" style="width: 80px; height: 4px; border-radius: 2px;"></div>
+        </header>
+
+        <div class="row justify-content-center mb-4">
+            <div class="col-md-8 col-lg-6">
+                <img src="project-image.jpg" alt="Developer Workspace" class="img-fluid rounded-3 shadow-lg border">
+            </div>
+        </div>
+
+        <div class="mb-5">
+            <button id="colorBtn" class="btn btn-primary btn-lg shadow-sm">Change Background Color</button>
+        </div>
+
+        <div class="row g-4 justify-content-center text-start">
+            
+            <div class="col-md-6 col-lg-5">
+                <div class="card h-100 shadow-sm border-0 p-4">
+                    <h3 class="h4 text-secondary mb-3">Task 5: Live Data from API</h3>
+                    <p id="api-loading" class="text-muted class-italic">Loading live data...</p>
+                    <div id="api-content" class="p-3 bg-light border-start border-primary border-4 rounded" style="display: none;">
+                        <h5 id="api-title" class="text-primary text-capitalize fw-bold"></h5>
+                        <p id="api-body" class="text-muted small mb-0"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-5">
+                <div class="card h-100 shadow-sm border-0 p-4">
+                    <h3 class="h4 text-secondary mb-3">Task 6: Contact & Feedback Form</h3>
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-semibold small">Full Name:</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your name">
+                            <div class="text-danger small mt-1 fw-medium" id="nameError"></div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold small">Email Address:</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email">
+                            <div class="text-danger small mt-1 fw-medium" id="emailError"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100 fw-bold">Submit Form</button>
+                    </form>
+                    <div id="successMsg" class="alert alert-success mt-3 text-center fw-bold" style="display: none;">
+                        Form submitted successfully!
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="mt-5 pt-4 border-top">
+            <p class="text-muted small">© 2026 | Front-End Developer Internship at Cognifyz Technologies</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+/* Media Query: Jab screen mobile jitni choti ho (600px se kam) */
+@media (max-width: 600px) {
+    body {
+        padding: 20px !important; /* Mobile me padding thodi kam ho jaye */
+       /* background-color: #e8ecef !important; /* Mobile par halka alag tint dikhe */
+    }
+    h1 {
+        font-size: 26px !important; /* Heading choti ho jaye taaki screen se bahar na bhaage */
+    }
+    h2 {
+        font-size: 16px !important;
+    }
+    p {
+        font-size: 15px !important;
+    }
+}
+
+/* Button ke liye thodi styling jo Task 4 me kaam aayegi */
+.my-btn {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.my-btn:hover {
+    background-color: #004085;
+}

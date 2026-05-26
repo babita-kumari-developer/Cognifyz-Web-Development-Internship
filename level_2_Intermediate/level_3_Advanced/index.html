@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Website - Level 3 Complete</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-color: #f4f7f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 40px; text-align: center; color: #333;">
+
+    <h1>My Internship Project</h1>
+    <h2>Level 3: Advanced (API & Form Validation)</h2>
+    
+    <hr style="width: 100px; border: 2px solid #0056b3; margin: 20px auto;">
+
+    <p style="font-size: 18px; line-height: 1.6; max-width: 600px; margin: 20px auto; color: #555;">
+        Welcome to Level 3! Here, we fetch live data from an external API and have built a secure contact form with client-side validation.
+    </p>
+
+    <div>
+        <img src="project-image.jpg" alt="Developer Workspace" style="width: 100%; max-width: 500px; height: auto; border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.15); border: 1px solid #ddd; margin-top: 15px;">
+    </div>
+
+    <button id="colorBtn" class="my-btn">Change Background Color</button>
+
+    <hr style="width: 80%; border: 1px solid #ddd; margin: 40px auto;">
+
+    <div class="api-section">
+        <h3>Task 5: Live Data from API</h3>
+        <p id="api-loading">Loading live data...</p>
+        <div id="api-content" class="api-card" style="display: none;">
+            <h4 id="api-title" style="margin: 0 0 10px 0; color: #0056b3;"></h4>
+            <p id="api-body" style="margin: 0; color: #555; font-size: 14px; line-height: 1.5;"></p>
+        </div>
+    </div>
+
+    <hr style="width: 80%; border: 1px solid #ddd; margin: 40px auto;">
+
+    <div class="form-section">
+        <h3>Task 6: Contact & Feedback Form</h3>
+        <form id="contactForm" novalidate>
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <div class="error-msg" id="nameError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" placeholder="Enter your email">
+                <div class="error-msg" id="emailError"></div>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Form</button>
+        </form>
+        <div id="successMsg" class="success-msg">Form submitted successfully!</div>
+    </div>
+
+    <p style="margin-top: 40px; font-size: 14px; color: #888;">
+        © 2026 | Front-End Developer Internship
+    </p>
+
+    <script src="script.js"></script>
+</body>
+</html>

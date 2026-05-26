@@ -1,0 +1,13 @@
+// Task 8: Sass variables and nesting demonstration
+$primary-brand: #0056b3;
+$layout-bg: #f8f9fa;
+
+body {
+  background-color: $layout-bg;
+  
+  header {
+    h1 {
+      color: $primary-brand;
+    }
+  }
+}
